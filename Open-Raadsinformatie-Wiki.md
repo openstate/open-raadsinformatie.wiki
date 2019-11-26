@@ -1,1 +1,0 @@
-This wiki is used to document decision making and to act as a reference. Issues that have been closed can be documented here so they don't get lost.
