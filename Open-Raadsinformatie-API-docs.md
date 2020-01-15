@@ -44,7 +44,7 @@ If you want to see some examples of how to query this endpoint, check out [`exam
 APIs change over time, and some of these changes could break implementations.
 At all times, we try to minimize these breaking changes.
 When these are necessary, however, we will upgrade the API version.
-If you want to receive notifications prior to breaking API changes, subscribe by mailing to [joep@argu.co](mailto:joep@argu.co?subject=ORIAPI) with the subject: "ORIAPI".
+If you want to receive notifications prior to breaking API changes, subscribe by mailing to [joep@ontola.co](mailto:joep@ontola.co?subject=ORIAPI) with the subject: "ORIAPI".
 
 ### Changes from V0 to V1
 
@@ -75,7 +75,7 @@ In the future, we hope to use the [VNG Open Raadsinformatie spec](https://github
 - [1848.nl](https://1848.nl), which features a notification system (contact: Lucas Benschop)
 - [WaarOverheid](https://waaroverheid.nl/), a location based app to navigate, search and subscribe to ORI data (contact: Alex Olieman)
 - [Argu.co](https://argu.co), an e-democracy platform for civic engagement (contact: [Joep Meindertsma](mailto:joep@argu.co))
-- [Raadstalk](https://www.vngrealisatie.nl/producten/raadstalk), a widget that shows trending topics that municipalities discuss. (contact: [Joep Meindertsma](mailto:joep@argu.co), [repo](https://github.com/ontola/raadstalk))
+- [Raadstalk](https://www.vngrealisatie.nl/producten/raadstalk), a widget that shows trending topics that municipalities discuss. (contact: [Joep Meindertsma](mailto:joep@ontola.io), [repo](https://github.com/ontola/raadstalk))
 - Semantic Analysis of municipality data (contact: Robert Goené)
 - Oberon Open Stateninformatie - Browser plugin (contact: Hans-Peter Harmsen)
 - HierOverheid (in progress) (contact: Alex Olieman)
@@ -88,13 +88,14 @@ If you have general questions about Open Raadsinformatie, get in touch with proj
 
 ### How can my municipality / government
 
-Ask your municipality to fill in [this form](https://formulieren.vngrealisatie.nl/deelname_openraadsinformatie)!
+Municipalities can fill in [this form from VNG](https://formulieren.vngrealisatie.nl/deelname_openraadsinformatie). 
+Other governments (provinces) should mail to [joep@ontola.io](mailto:joep@ontola.io).
 
 ### Who's behind this project?
 
 ORI was initiated by the [Open State Foundation](https://openstate.eu).
 [VNG Realisatie](https://www.vngrealisatie.nl/producten/pilots-open-raadsinformatie) is the main funder.
-[Ontola](https://ontola.io) / [Argu](https://argu.co) is responsible for the technology.
+[Ontola](https://ontola.io) (the company behind [Argu](https://argu.co)) is responsible for the technology.
 
 ### Which projects does the API use?
 
