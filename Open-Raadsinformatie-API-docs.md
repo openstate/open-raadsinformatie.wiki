@@ -44,10 +44,7 @@ If you want to see some examples of how to query this endpoint, check out [`exam
 APIs change over time, and some of these changes could break implementations.
 At all times, we try to minimize these breaking changes.
 When these are necessary, however, we will upgrade the API version.
-If you want to receive notifications prior to breaking API changes, subscribe by mailing to [joep@argu.co](mailto:joep@argu.co?subject=ORI API versioning) with the subject: "ORI API versioning".
-
-- The REST API should be considered stable.
-- The Elastic API has various undocument endpoints.
+If you want to receive notifications prior to breaking API changes, subscribe by mailing to [joep@argu.co](mailto:joep@argu.co?subject=ORIAPI) with the subject: "ORIAPI".
 
 ### Changes from V0 to V1
 
